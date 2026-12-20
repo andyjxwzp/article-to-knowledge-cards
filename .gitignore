@@ -1,0 +1,12 @@
+# 运行框架的工具输出暂存目录（临时文件，不入库）
+.tmp-tool-results/
+
+# 系统与编辑器杂项
+.DS_Store
+*.log
+*.swp
+*~
+
+# Python 缓存（本项目不含脚本，预防后续误提交）
+__pycache__/
+*.pyc
